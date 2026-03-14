@@ -3,6 +3,7 @@
 A decentralized, fully auditable, and transparent smart contract designed for municipal traffic administration. This system eliminates the opacity of traditional traffic fine systems by placing the issuance, contesting, adjudication, and payment of fines on the Ethereum blockchain.
 
 **Author:** Suvam Paul
+
 **License:** MIT
 
 ---
