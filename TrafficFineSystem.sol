@@ -5,7 +5,7 @@ contract TrafficSystem {
     
     // --- State Variables ---
     address public admin;
-    address public pendingAdmin; // 2-step admin transfer
+    address public pendingAdmin;
     uint256 private nextViolationId;
 
     // --- Enums & Structs ---
